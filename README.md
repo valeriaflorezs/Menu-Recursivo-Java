@@ -1,44 +1,44 @@
-# 🔁 Java Recursive Menu: Implementación de 10 Funciones Recursivas
+# Java Recursive Menu: 10 Recursive Functions
 
-Este proyecto es una aplicación de escritorio desarrollada en **Java** y **NetBeans** que funciona como un **menú interactivo** (GUI) para demostrar el dominio de la **Recursividad**.
+**English** · [Español](README.es.md)
 
-El programa permite al usuario ejecutar y visualizar el resultado de **diez operaciones fundamentales** implementadas de forma puramente recursiva. El objetivo es proporcionar una prueba funcional del dominio de la lógica algorítmica y la aplicación de los casos base.
+Java Swing desktop app (NetBeans project) with an interactive menu that runs ten classic algorithms, each implemented **purely with recursion** and an explicit base case.
 
----
+## Features
 
-## ✨ Funcionalidades y Algoritmos Implementados
+| # | Operation | Function | Approach |
+|---|---|---|---|
+| 1 | Multiplication | `multiply(x, y)` | Repeated recursive addition |
+| 2 | Sum up to *k* | `sumtok(k)` | Sum of integers 1..*k* |
+| 3 | Sum of odd numbers | `ADDODD(n)` | Sum of odd numbers 1..*n* |
+| 4 | Sum of digits | `sumOfDigits(n)` | Digit decomposition |
+| 5 | Character count | `countChr(str)` | Counts a character over substrings |
+| 6 | Power | `potencia(a, b)` | Repeated recursive multiplication |
+| 7 | Greatest common divisor | `mcd(a, b)` | Recursive Euclidean algorithm |
+| 8 | Combinations | `combinacion(n, m)` | Pascal's identity |
+| 9 | Factorial | `factorial(n)` | *n*! |
+| 10 | Fibonacci | `fibo(n)` | *n*-th Fibonacci number |
 
-El proyecto incluye la implementación recursiva de los siguientes 10 algoritmos, con un enfoque en la eficiencia y el manejo correcto del caso base:
+## Tech stack
 
-| Operación | Nombre de la Función | Descripción Algorítmica |
-| :--- | :--- | :--- |
-| **1.** Multiplicación | `multiply(x, y)` | Realiza la multiplicación de $x$ por $y$ a través de sumas sucesivas recursivas. |
-| **2.** Sumatoria hasta K | `sumtok(k)` | Calcula la sumatoria de todos los números enteros desde 1 hasta $k$. |
-| **3.** Suma de Impares | `ADDODD(n)` | Calcula la suma de todos los números impares dentro del rango de 1 a $n$. |
-| **4.** Suma de Dígitos | `sumOfDigits(n)` | Descompone un número entero y retorna la suma de todos sus dígitos.|
-| **5.** Conteo de Caracteres | `countChr(str)` | Cuenta las ocurrencias de un carácter específico (definido internamente, ej. 'A') recorriendo la subcadena recursivamente. |
-| **6.** Potencia | `potencia(a, b)` | Calcula el resultado de elevar una base $a$ a un exponente $b$ ($a^b$) mediante multiplicaciones recursivas. |
-| **7.** Máximo Común Divisor | `mcd(a, b)` | Implementa el algoritmo de Euclides de forma recursiva para encontrar el Máximo Común Divisor entre dos números $a$ y $b$. |
-| **8.** Combinatoria | `combinacion(n, m)` | Calcula el coeficiente binomial $\binom{n}{m}$ utilizando la identidad recursiva de Pascal. |
-| **9.** Factorial | `factorial(n)` | Calcula el factorial de un número entero $n$ ($n!$). |
-| **10.** Fibonacci | `fibo(n)` | Calcula el $n$-ésimo número de la serie de Fibonacci. |
+Java · Swing · Apache NetBeans
 
-## 💻 Tecnologías
+## Getting started
 
-* **Lenguaje de Programación:** Java
-* **Entorno de Desarrollo (IDE):** Apache NetBeans IDE (Estructura de proyecto)
-* **Interfaz Gráfica:** Java Swing / AWT (Implementado en `Recursividad.java`)
+```bash
+git clone https://github.com/valeriaflorezs/Menu-Recursivo-Java.git
+```
 
-## 🚀 Cómo Ejecutar el Proyecto
+Open the folder in Apache NetBeans (main class: `Recursividad.java`), then build and run.
 
-1.  **Clonar el Repositorio:**
-    ```bash
-    git clone [https://github.com/valeriaflorezs/Menu-Recursivo-Java.git](https://github.com/tu-usuario/Menu-Recursivo-Java.git)
-    ```
-2.  **Abrir en NetBeans:** Abre la carpeta principal del proyecto en Apache NetBeans IDE (el archivo principal es `Recursividad.java`).
-3.  **Ejecutar:** Compila y lanza la interfaz gráfica directamente desde el IDE.
+## Project structure
 
-## 👥 Autoras
+```
+Recursividad.java   # GUI and the 10 recursive functions
+Recursividad.form   # NetBeans form layout
+```
 
-* **Valeria Florez Sarmiento**
-* María Fernanda Viloria Zapata
+## Authors
+
+- **Valeria Florez Sarmiento** · [GitHub](https://github.com/valeriaflorezs)
+- María Fernanda Viloria Zapata
